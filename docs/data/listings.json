@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:01:17.780Z",
+  "updatedAt": "2026-12-04T11:28:31.590Z",
   "eligibilityBaseYear": 2025,
   "personas": [
     "1인가구",
@@ -13,7 +13,7 @@
     "수급자",
     "무주택"
   ],
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "source": "청약홈",
@@ -101,6 +101,46 @@
         "income": "일반공급은 보통 소득·자산 요건 없음(추첨·가점)",
         "asset": "일반공급 요건 없음",
         "note": "청약통장+무주택/세대주 등. 특별공급은 유형별 소득요건 별도"
+      }
+    },
+    {
+      "source": "LH",
+      "category": "LH 임대",
+      "group": "임대",
+      "detailType": "국민임대",
+      "name": "하남풍산3단지 국민임대 예비입주자 모집",
+      "address": "",
+      "areaName": "경기도",
+      "announceDate": "2026.12.04",
+      "receiptBegin": "",
+      "receiptEnd": "",
+      "totalHouseholds": "",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "status": "upcoming",
+      "statusLabel": "예정",
+      "statusOrder": 2,
+      "daysLeft": null,
+      "personas": [
+        "1인가구",
+        "신혼부부",
+        "고령자",
+        "무주택"
+      ],
+      "tags": [
+        "LH",
+        "국민임대",
+        "임대",
+        "1인가구",
+        "신혼부부",
+        "고령자",
+        "무주택"
+      ],
+      "eligibility": {
+        "type": "국민임대",
+        "single": "가능",
+        "income": "도시근로자 월평균소득 70% 이하(1인 90%, 2인 80%)",
+        "asset": "총자산·자동차 기준 충족",
+        "note": "무주택세대구성원"
       }
     },
     {
