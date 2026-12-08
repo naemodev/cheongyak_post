@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:03:48.040Z",
+  "updatedAt": "2026-12-08T22:15:50.629Z",
   "sent": [
     "APT:2026820004:announce",
     "무순위/잔여:2026910130:announce",
@@ -118,6 +118,8 @@
     "APT:2026000590:closing",
     "APT:2026000619:announce",
     "LH 임대:06:하남풍산3단지 국민임대 예비입주자 모집:announce",
-    "APT:2026000595:announce"
+    "APT:2026000595:announce",
+    "APT:2026000612:open",
+    "APT:2026000612:closing"
   ]
 }
