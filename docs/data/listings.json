@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:13:18.442Z",
+  "updatedAt": "2026-12-13T09:55:54.850Z",
   "eligibilityBaseYear": 2025,
   "personas": [
     "1인가구",
@@ -31,7 +31,7 @@
       "status": "upcoming",
       "statusLabel": "예정",
       "statusOrder": 2,
-      "daysLeft": 2,
+      "daysLeft": 1,
       "personas": [
         "1인가구",
         "무주택"
@@ -66,7 +66,7 @@
       "status": "upcoming",
       "statusLabel": "예정",
       "statusOrder": 2,
-      "daysLeft": 3,
+      "daysLeft": 2,
       "personas": [
         "1인가구",
         "예비신혼부부",
@@ -110,7 +110,7 @@
       "status": "upcoming",
       "statusLabel": "예정",
       "statusOrder": 2,
-      "daysLeft": 5,
+      "daysLeft": 4,
       "personas": [
         "1인가구",
         "예비신혼부부",
@@ -154,7 +154,7 @@
       "status": "upcoming",
       "statusLabel": "예정",
       "statusOrder": 2,
-      "daysLeft": 11,
+      "daysLeft": 10,
       "personas": [
         "1인가구",
         "예비신혼부부",
@@ -198,7 +198,7 @@
       "status": "upcoming",
       "statusLabel": "예정",
       "statusOrder": 2,
-      "daysLeft": 12,
+      "daysLeft": 11,
       "personas": [
         "1인가구",
         "예비신혼부부",
