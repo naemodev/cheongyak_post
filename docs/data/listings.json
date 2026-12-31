@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:38:24.191Z",
+  "updatedAt": "2026-12-31T03:30:12.293Z",
   "eligibilityBaseYear": 2025,
   "personas": [
     "1인가구",
@@ -28,10 +28,10 @@
       "receiptEnd": "2026-12-30",
       "totalHouseholds": "394",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
-      "status": "closing",
-      "statusLabel": "마감임박",
-      "statusOrder": 0,
-      "daysLeft": 0,
+      "status": "closed",
+      "statusLabel": "마감",
+      "statusOrder": 3,
+      "daysLeft": null,
       "personas": [
         "생애최초",
         "예비신혼부부",
